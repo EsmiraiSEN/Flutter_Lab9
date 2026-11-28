@@ -1,17 +1,26 @@
-# slot_machine_isenbekova
+# Лабораторная работа №9. Flutter: StatefulWidget и управление состоянием
 
-A new Flutter project.
+**Выполнил:** Исенбекова Эсмира
+**Группа:** ИСП-241
+**Дата сдачи:** 28.11.26
 
-## Getting Started
+## Что изучили
+В ходе выполнения лабораторной работы мы изучили и закрепили следующие темы:
+1. Разницу между `StatelessWidget` и `StatefulWidget` — научились понимать, когда виджету нужно хранить и изменять свое внутреннее состояние.
+2. Управление состоянием с помощью метода `setState()` — освоили, как сообщать фреймворку Flutter об изменениях, чтобы он перерисовывал интерфейс.
+3. Работу с асинхронным кодом (`async`/`await`) и таймерами — научились добавлять задержки для реализации анимации прокрутки барабанов.
+4. Подключение локальных ресурсов (assets) — научились регистрировать изображения в `pubspec.yaml` и выводить их через `Image.asset()`.
+5. Обработку нажатий кнопок и блокировку UI-элементов — научились отключать кнопку (передавать `null` в `onPressed`), если действие недоступно (например, закончились монеты).
 
-This project is a starting point for a Flutter application.
+## Скриншот финального приложения
+![Скриншот слот-машины](img/step4_Isenbekova.png)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Инструкция по запуску
+1. Убедитесь, что у вас установлен Flutter SDK и настроен эмулятор (или браузер Chrome).
+2. Склонируйте репозиторий и перейдите в папку проекта:
+   ```bash
+   git clone <URL_вашего_репозитория>
+   cd slot_machine_isbenbekova
+   ```
+3. Получите зависимости: flutter pub get
+4. Запустите приложение в браузере Chrome: flutter run -d chrome
